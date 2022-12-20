@@ -20,31 +20,14 @@ Foto van interactie
 
 # Interactie 2
 
-Voor deze interactie wilde ik een `"click"` event gebruiken.
+Voor deze interactie wilde ik een `"mousedown"` event gebruiken.
 ```JS
-interface.addEventListener("click", interfaceHandler);
+events.addEventListener("mousedown", eventsHandler);
 ```
 
 In de CSS heb ik een trucje uitgevoerd met 
 ```CSS
-transform: translateY(); 
-```
-
-Foto van interactie
-
-
-<hr>
-
-# Interactie 3
-
-Voor deze interactie wilde ik een `"click"` event gebruiken.
-```JS
-interface.addEventListener("click", interfaceHandler);
-```
-
-In de CSS heb ik een trucje uitgevoerd met 
-```CSS
-transform: translateY(); 
+background-color: var(--magenta);
 ```
 
 Foto van interactie
@@ -62,6 +45,45 @@ In de CSS heb ik een trucje uitgevoerd met
 ```CSS
 transform: translateY(); 
 ```
+
+H
+Foto van interactie
+
+<hr>
+
+# Interactie 3
+
+Voor deze interactie wilde ik een `"click"` event gebruiken en aan elk `<a>` element een random class geven.
+Deze interactie vond ik erg leuk om te maken, omdat ik steeds met moeilijke ideeën kwam. 
+Ik heb een array aangemaakt met daarin de classes die iets betekenen binnen mijn CSS.
+Daarna een functie voor de iteratie door de array. Pak een willekeurige class en zet die op een `<a>` element in HTML.
+
+
+
+```JS
+interface.addEventListener("click", randomizerFun);
+
+function getRandomElement(array) {
+  return array[Math.floor(Math.random() * array.length)];
+}
+
+// Function for distributing classes
+function randomizerFun() {
+  // Distribute the classes to the elements
+  for (var i = 0; i < elements.length; i++) {
+    elements[i].classList.add(getRandomElement(classes));
+  }
+  // setTimeout for removing all classes from the <a> elements
+  setTimeout(() => {
+    let elements = document.querySelectorAll("a");
+    for (var i = 0; i < elements.length; i++) {
+      elements[i].removeAttribute("class");
+    }
+  }, 5000);
+}
+```
+
+Hiervoor heb ik geen CSS gebruikt
 
 Foto van interactie
 

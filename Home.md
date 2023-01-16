@@ -2,8 +2,9 @@ Welkom bij de wiki van fix-the-flow-ui-events, waar ik probeer leuke interacties
 
 De inhoudsopgave:
 
-## Interactie 1 <br>
-In deze interactie heb ik gebruik gemaakt van een `click event`
+## Interactie 1
+In deze interactie heb ik gebruik gemaakt van een `click event` 
+
 <image src="https://user-images.githubusercontent.com/64197688/212627259-c6b19666-4a1d-4f52-8f14-dcb98ecb664c.png" width="400px">
 
 ## Interactie 2 <br>

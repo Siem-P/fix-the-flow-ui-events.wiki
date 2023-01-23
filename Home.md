@@ -31,6 +31,10 @@ Ik let ook op waar de focus ligt. Met tabben kan ik dan ook leuke interactie mak
 <image src="https://user-images.githubusercontent.com/64197688/212627336-02350743-d833-4681-89ab-bac43fd25902.png" width="400px">
 
 ## Interactie 4 <br>
+In deze interactie beweegt het element naar rechts en links voor een oneindige tijd.
+
+In de CSS heb ik een `@keyframe` die ervoor zorgt dat het element met `transform: translateX(100%)` naar rechts en naar links verplaatst.
+De iteration count is `infinite`.
 
 <image src="https://user-images.githubusercontent.com/64197688/212627338-60b02fd6-73ba-4fcd-917a-f7ddaab73064.png" width="400px">
 
@@ -38,6 +42,12 @@ Ik let ook op waar de focus ligt. Met tabben kan ik dan ook leuke interactie mak
 <image src="https://user-images.githubusercontent.com/64197688/212627334-81a5261f-9e4a-4b2e-89c4-9d39a1a8fbb5.png" width="400px">
 
 ## Interactie 6 <br>
+In deze interactie heb ik het `mouseover event` gebruikt in JavaScript. Als de mouseover event getriggered wordt dan roteert het element 360 graden rechtsom. Eigenlijk een soort :hover, maar dan in JavaScript.
+
+In de CSS heb ik een `@keyframe` gemaakt waar een `transform: rotate(360deg);` in staat. De animatie duurt 0.5 seconde.
+
+In de JavaScript heb ik een `wireflow.addEventListener("mouseover", rotateElement);`. Hier zet ik de class op het element wanneer er over het element gehovered wordt. Het scriptje zit zo in elkaar, dat wanneer je een enkele keer erover heen gaat, het element de class behoudt en eigenlijk voor altijd blijft roteren. Totdat je de class toggled door er weer over heen te hoveren.
+
 <image src="https://user-images.githubusercontent.com/64197688/212627331-6dc453c0-9c6a-456a-a411-0841bd2bdebd.png" width="400px">
 
 ## Interactie 7 <br>

@@ -2,18 +2,36 @@ Welkom bij de wiki van fix-the-flow-ui-events, waar ik probeer leuke interacties
 
 De inhoudsopgave:
 
-## Interactie 1
-In deze interactie heb ik gebruik gemaakt van een `click event` 
+## Interactie / Schets 1
+In deze interactie heb ik gebruik gemaakt van een `click event`. Wanneer er geklikt wordt op het element 'Interface' dan **fade** het element **out** naar beneden, daarna **fade** het element van boven **in**.
+
+In de CSS heb ik gebruikt van een `@keyframe` die het element verplaatst op de Y-axis met behulp van `transform: translateY(-4rem);`, daarbij veranderd de `opacity: 1;` naar `opacity: 0;`.
+
+In de JavaScript gebruik ik de classnames als variabel namen: `interface.addEventListener("click", interfaceHandler);`.
 
 <image src="https://user-images.githubusercontent.com/64197688/212627259-c6b19666-4a1d-4f52-8f14-dcb98ecb664c.png" width="400px">
 
-## Interactie 2 <br>
+## Interactie / Schets 2 
+In deze interactie heb ik gebruik gemaakt van een `mousedown event`. Wanneer het element voor ingedrukt word veranderd de kleur van het element. 
+
+In de CSS heb ik een class met `background-color: var(--magenta);`. Deze zal getoggled worden m.b.v JavaScript.
+
+In de JavaScript heb ik gebruik gemaakt van `events.addEventListener("mousedown", eventsHandler);` om de eventlistener te koppelen aan het element.
+
 <image src="https://user-images.githubusercontent.com/64197688/212627284-8428c253-65fc-4ceb-ab49-6197d4f5eeb1.png" width="400px">
 
 ## Interactie 3 <br>
+In deze interactie heb ik gebruikt gemaakt van een `click event` en ik heb met behulp van een if-statement gekeken op welk element de focus zat en welke niet. Deze werkt met het klikken of tabben over elementen. Elk element dat niet gefocust is wordt geblurred. Het element dat op dat moment gefocust heeft geen blur effect.
+
+In de CSS heb ik een class aangemaakt die een filter op een element zet met `filter: blur(2px);`.
+
+In de JavaScript gaat het er complexer aan toe. Met een `for loop` iterate ik door alle `<a>` elementen heen. Hier check ik eerst of het `id` gelijk is aan `#and`, zodat deze niet geblurred wordt. Alle id's waar dit niet gelijk aan is mogen geblurred worden. 
+Ik let ook op waar de focus ligt. Met tabben kan ik dan ook leuke interactie maken. In dit geval kijk ik met `document.activeElement` waar de focus ligt op een element.
+
 <image src="https://user-images.githubusercontent.com/64197688/212627336-02350743-d833-4681-89ab-bac43fd25902.png" width="400px">
 
 ## Interactie 4 <br>
+
 <image src="https://user-images.githubusercontent.com/64197688/212627338-60b02fd6-73ba-4fcd-917a-f7ddaab73064.png" width="400px">
 
 ## Interactie 5 <br>

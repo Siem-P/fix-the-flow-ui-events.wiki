@@ -54,10 +54,26 @@ In de JavaScript heb ik een `wireflow.addEventListener("mouseover", rotateElemen
 <image src="" width="">
 
 ## Interactie 8 <br>
+In deze interactie heb ik een longpress gemaakt. Als de knop voor minstens twee seconden lang wordt ingedrukt, dan wordt er een actie uitgevoerd.
+Het element roteert 360 graden op de Y-Axis.
+
+In de CSS heb ik een `@keyframe` gemaakt. In deze korte timeline wordt de kleur van het element aangepast en roteert het op de Y-axis.
+
+In de JavaScript heb ik een; `states.addEventListener("mousedown", function() {` - Mousedown event. In dit event check ik ook of de knop wordt ingedrukt voor minstens twee seconden. Zo niet, dan wordt de `timeout` gereset.
+
 <image src="https://user-images.githubusercontent.com/64197688/212627330-10c8147f-4a8d-47de-a2a6-ffda57b5f2ee.png" width="400px">
 
 
 ## Interactie 9 <br>
+In deze interactie heb ik gebruik gemaakt van een Doubleclick event. Na het dubbelklikken op het element komt er een tekstwolkje net een tekstje er in tevoorschijn.
+
+In de CSS heb ik een class .cloud waar wat kleine vormgeving op gestyled is.
+
+In de JavaScript heb ik paar regels geschreven. Ik heb een eventlistener die kijkt naar een `dblclick` event. 
+- `labels.addEventListener("dblclick", () => {`
+
+In deze functie wordt ook een beetje styling toegepast op het element die zichtbaar wordt nadat er een doubleclick event plaatsvindt.
+
 <image src="https://user-images.githubusercontent.com/64197688/212627324-90ce6817-9e05-488f-a858-93cd6db9fc2b.png" width="400px">
 
 ## Interactie 10

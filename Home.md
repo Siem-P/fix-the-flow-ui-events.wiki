@@ -46,17 +46,25 @@ In deze interactie heb ik het `mouseover event` gebruikt in JavaScript. Als de m
 
 In de CSS heb ik een `@keyframe` gemaakt waar een `transform: rotate(360deg);` in staat. De animatie duurt 0.5 seconde.
 
-In de JavaScript heb ik een `wireflow.addEventListener("mouseover", rotateElement);`. Hier zet ik de class op het element wanneer er over het element gehovered wordt. Het scriptje zit zo in elkaar, dat wanneer je een enkele keer erover heen gaat, het element de class behoudt en eigenlijk voor altijd blijft roteren. Totdat je de class toggled door er weer over heen te hoveren.
+In de JavaScript heb ik een `wireflow.addEventListener("mouseover", rotateElement);`. Hier zet ik de class op het element wanneer er over het element gehovered wordt. Het scriptje zit zo in elkaar, dat wanneer je een enkele keer erover heen hovered, het element de class behoudt en eigenlijk voor altijd zal blijven roteren. Totdat je de class toggled door er weer over heen te hoveren.
 
 <image src="https://user-images.githubusercontent.com/64197688/212627331-6dc453c0-9c6a-456a-a411-0841bd2bdebd.png" width="400px">
 
-## Interactie 7 <br>
-![Interactie 7](https://user-images.githubusercontent.com/64197688/214277524-91230183-d582-4284-b482-53606d139957.png)
+## Interactie / Schets 7
+In deze interactie maak ik gebruik van een `keyup` event. Wanneer het element geselecteerd is en er een willekeurige toets ingedrukt en losgelaten wordt. Dan zal een actie worden uitgevoerd worden. Het element verschuift naar links en naar rechts en veranderd tegelijkertijd van kleur.
 
+In de CSS heb ik een `@keyframe` aangemaakt waar een `transform` ervoor zorgt dat de positie op de X-axis veranderd wordt. Ook verandert de kleur op de helft van de animatie.
 
-<image src="" width="">
+In de JavaScript heb ik een keydown event listener gedefiniëerd;
 
-## Interactie 8 <br>
+`keydown.addEventListener('keydown', keydownHandler)` <br>
+`keydown.addEventListener('animationend', keydownHandler)`
+
+Ik wacht ook tot de animatie over is voordat het opnieuw uitgevoerd kan worden.
+
+<image src="https://user-images.githubusercontent.com/64197688/214277524-91230183-d582-4284-b482-53606d139957.png" width="400px">
+
+## Interactie / Schets 8
 In deze interactie heb ik een longpress gemaakt. Als de knop voor minstens twee seconden lang wordt ingedrukt, dan wordt er een actie uitgevoerd.
 Het element roteert 360 graden op de Y-Axis.
 
@@ -67,7 +75,7 @@ In de JavaScript heb ik een; `states.addEventListener("mousedown", function() {`
 <image src="https://user-images.githubusercontent.com/64197688/212627330-10c8147f-4a8d-47de-a2a6-ffda57b5f2ee.png" width="400px">
 
 
-## Interactie 9 <br>
+## Interactie / Schets 9
 In deze interactie heb ik gebruik gemaakt van een Doubleclick event. Na het dubbelklikken op het element komt er een tekstwolkje net een tekstje er in tevoorschijn.
 
 In de CSS heb ik een class .cloud waar wat kleine vormgeving op gestyled is.
@@ -79,6 +87,12 @@ In deze functie wordt ook een beetje styling toegepast op het element die zichtb
 
 <image src="https://user-images.githubusercontent.com/64197688/212627324-90ce6817-9e05-488f-a858-93cd6db9fc2b.png" width="400px">
 
-## Interactie 10
-![Interactie 10](https://user-images.githubusercontent.com/64197688/214277583-f637d5d1-16d7-4571-9e33-9ef238a6c9e7.png)
+## Interactie / Schets 10
+In deze interactie maak ik gebruik van een keyup event listener. Na het selecteren van het element is zal na het indrukken van een toets, een actie uitgevoerd worden. Deze actie laat het element vervolgens naar boven, naar beneden en zijn oorspronkelijke plek verplaatsen.
+
+In de CSS heb ik een `@keyframe` die ervoor zorgt dat het element beweegt over de X-axis. De kleur van het element wordt ook veranderd op de helft van de animatie.
+
+In de JavaScript heb ik een `keyup EventListener` die ervoor zorgt dat wanneer een toets wordt ingedrukt, er een actie wordt uitgevoerd op het element.
+Dit werkt alleen als het desbetreffende element geselecteerd is.
+<img src="https://user-images.githubusercontent.com/64197688/214277583-f637d5d1-16d7-4571-9e33-9ef238a6c9e7.png" width="400px">
 

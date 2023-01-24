@@ -20,7 +20,7 @@ In de JavaScript heb ik gebruik gemaakt van `events.addEventListener("mousedown"
 
 <image src="https://user-images.githubusercontent.com/64197688/212627284-8428c253-65fc-4ceb-ab49-6197d4f5eeb1.png" width="400px">
 
-## Interactie 3 <br>
+## Interactie / Schets 3
 In deze interactie heb ik gebruikt gemaakt van een `click event` en ik heb met behulp van een if-statement gekeken op welk element de focus zat en welke niet. Deze werkt met het klikken of tabben over elementen. Elk element dat niet gefocust is wordt geblurred. Het element dat op dat moment gefocust heeft geen blur effect.
 
 In de CSS heb ik een class aangemaakt die een filter op een element zet met `filter: blur(2px);`.
@@ -30,7 +30,7 @@ Ik let ook op waar de focus ligt. Met tabben kan ik dan ook leuke interactie mak
 
 <image src="https://user-images.githubusercontent.com/64197688/212627336-02350743-d833-4681-89ab-bac43fd25902.png" width="400px">
 
-## Interactie 4 <br>
+## Interactie / Schets 4
 In deze interactie beweegt het element naar rechts en links voor een oneindige tijd.
 
 In de CSS heb ik een `@keyframe` die ervoor zorgt dat het element met `transform: translateX(100%)` naar rechts en naar links verplaatst.
@@ -38,10 +38,10 @@ De iteration count is `infinite`.
 
 <image src="https://user-images.githubusercontent.com/64197688/212627338-60b02fd6-73ba-4fcd-917a-f7ddaab73064.png" width="400px">
 
-## Interactie 5 <br>
+## Interactie / Schets 5
 <image src="https://user-images.githubusercontent.com/64197688/212627334-81a5261f-9e4a-4b2e-89c4-9d39a1a8fbb5.png" width="400px">
 
-## Interactie 6 <br>
+## Interactie / Schets 6
 In deze interactie heb ik het `mouseover event` gebruikt in JavaScript. Als de mouseover event getriggered wordt dan roteert het element 360 graden rechtsom. Eigenlijk een soort :hover, maar dan in JavaScript.
 
 In de CSS heb ik een `@keyframe` gemaakt waar een `transform: rotate(360deg);` in staat. De animatie duurt 0.5 seconde.

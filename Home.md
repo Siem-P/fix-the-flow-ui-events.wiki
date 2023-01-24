@@ -51,6 +51,9 @@ In de JavaScript heb ik een `wireflow.addEventListener("mouseover", rotateElemen
 <image src="https://user-images.githubusercontent.com/64197688/212627331-6dc453c0-9c6a-456a-a411-0841bd2bdebd.png" width="400px">
 
 ## Interactie 7 <br>
+![Interactie 7](https://user-images.githubusercontent.com/64197688/214277524-91230183-d582-4284-b482-53606d139957.png)
+
+
 <image src="" width="">
 
 ## Interactie 8 <br>
@@ -77,4 +80,5 @@ In deze functie wordt ook een beetje styling toegepast op het element die zichtb
 <image src="https://user-images.githubusercontent.com/64197688/212627324-90ce6817-9e05-488f-a858-93cd6db9fc2b.png" width="400px">
 
 ## Interactie 10
+![Interactie 10](https://user-images.githubusercontent.com/64197688/214277583-f637d5d1-16d7-4571-9e33-9ef238a6c9e7.png)
 

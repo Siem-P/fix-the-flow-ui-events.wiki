@@ -38,9 +38,6 @@ De iteration count is `infinite`.
 
 <image src="https://user-images.githubusercontent.com/64197688/212627338-60b02fd6-73ba-4fcd-917a-f7ddaab73064.png" width="400px">
 
-## Interactie / Schets 5
-<image src="https://user-images.githubusercontent.com/64197688/212627334-81a5261f-9e4a-4b2e-89c4-9d39a1a8fbb5.png" width="400px">
-
 ## Interactie / Schets 6
 In deze interactie heb ik het `mouseover event` gebruikt in JavaScript. Als de mouseover event getriggered wordt dan roteert het element 360 graden rechtsom. Eigenlijk een soort :hover, maar dan in JavaScript.
 

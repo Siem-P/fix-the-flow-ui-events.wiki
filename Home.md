@@ -1,5 +1,30 @@
 Welkom bij de wiki van fix-the-flow-ui-events, waar ik probeer leuke interacties te maken door middel van HTML, CSS & JavaScript.
 
+Een kleine cheatsheet voor mijzelf en anderen:
+
+```JavaScript
+
+Mouse = { onclick, oncontextmenu, ondblcick, onmousedown, 
+onmouseenter, onmouseleave, onmousemove, onmouseover, onmouseout, onmouseup }
+
+Keyboard = { onkeydown, onkeypress, onkeyup }
+
+Frame = { onabort, onbeforeunload, onerror, onhashchange, onload, onpageshow, onpagehide, onresize, onscroll, onunload }
+
+Form = { onblur, onchange, onfocus, onfocusin, onfocusout, oninput, oninvalid, onreset, onsearch, onselect, onsubmit }
+
+Drag = { ondrag, ondragend, ondragenter, ondragleave, ondragover, ondragstart, ondrop }
+
+Animation = { animationend, animationiteration, animationstart }
+
+Media = { onabot, oncanplay, oncanplaythrough, ondurationchange, onended, onerror, onloadeddata, onloadedmetadata, onloadstart, onpause, onplay, onplaying, onprogress, onratechange, onseeked, onseeking, onstalled, onsuspend, ontimeupdate, onvolumechange, onwaiting }
+
+Miscellaneous = { transitionend, onmessage, onmousewheel, ononline, onoffline, onpopstate, onshow, onstorage, ontoggle, onwheel, ontouchcancel, ontouchend, ontouchmove, ontouchstart }
+
+```
+
+
+
 De inhoudsopgave:
 
 ## Interactie / Schets 1
